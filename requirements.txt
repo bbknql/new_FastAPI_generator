@@ -1,0 +1,6 @@
+jupyter>=2.4.8
+fastapi>=1.12.7
+matplotlib>=1.9.3
+flask>=2.15.8
+flask>=2.2.0
+jupyter>=3.12.8
